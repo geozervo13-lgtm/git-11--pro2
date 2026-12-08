@@ -7,8 +7,8 @@ public class Main {
         int sum = add(a, b);
 
 
-
     }
+
     public static int add(int a, int b) {
         return a + b;
     }
@@ -19,4 +19,5 @@ public class Main {
 
     public static int mul(int a, int b) {
         return a * b;
+    }
 }
