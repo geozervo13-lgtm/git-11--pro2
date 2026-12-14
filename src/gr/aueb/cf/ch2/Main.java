@@ -6,6 +6,8 @@ public class Main {
         int b = 10;
         int sum = add(a, b);
 
+        System.out.println("I am the best Java programmer");
+
 
     }
 
